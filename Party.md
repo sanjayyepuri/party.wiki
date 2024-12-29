@@ -37,5 +37,5 @@ The party will contains the details of the party and the invited guests. Each pa
 - RSVPs -- This is a collection of guests who have RSVPed to the party. Each RSVP will have the following fields:
   - Guest
   - RSVP Status
-  - RSVP Date
   - RSVP Time
+  - Additional Guest Count
